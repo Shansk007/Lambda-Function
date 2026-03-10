@@ -1,0 +1,16 @@
+Add  Iam policiy to access the EC2
+
+{
+  "Effect": "Allow",
+  "Action": [
+    "ec2:DescribeInstances"
+  ],
+  "Resource": "*"
+}
+
+Achived--
+
+Connect to AWS EC2
+Fetch all instances
+Extract Instance ID, State, and Name tag
+Print the results in logs (CloudWatch)
