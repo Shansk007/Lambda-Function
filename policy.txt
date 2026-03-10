@@ -14,3 +14,19 @@ Connect to AWS EC2
 Fetch all instances
 Extract Instance ID, State, and Name tag
 Print the results in logs (CloudWatch)
+--------------------------------------------------
+
+SNS -notification
+
+Attcah policy iam 
+
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Effect": "Allow",
+      "Action": "sns:Publish",
+      "Resource": "arn:aws:sns:us-east-1:416851286705:ec2-running"
+    }
+  ]
+}
